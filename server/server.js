@@ -7,6 +7,8 @@ import busRoutes from "./routes/busRoutes.js";
 
 import reportRoutes from "./routes/reportRoutes.js"
 
+import estimateRoutes from "./routes/estimateRoutes.js";
+
 const app = express();
 
 app.use(cors());
@@ -21,6 +23,7 @@ app.get("/", (req, res) => {
 app.use("/api/routes", routeRoutes);
 app.use("/api/buses", busRoutes);
 app.use("/api/reports", reportRoutes);
+app.use("/api/estimates", estimateRoutes);
 
 const PORT = 5000;
 
